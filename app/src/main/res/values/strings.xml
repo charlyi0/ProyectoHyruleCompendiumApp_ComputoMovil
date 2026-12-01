@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Proyecto CM2026</string>
+
+    <!-- Pantalla de inicio de sesion -->
+    <string name="login_archive_badge">HYRULE ARCHIVE ACCESS</string>
+    <string name="login_welcome_prefix">Open your eyes,</string>
+    <string name="login_welcome_highlight">Hero of Hyrule!</string>
+    <string name="login_email_label">Email</string>
+    <string name="login_email_placeholder">tallercmovil@gmail.com</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_password_placeholder">••••••••</string>
+    <string name="login_forgot_code">Forgot your password?</string>
+    <string name="login_button">Login</string>
+    <string name="login_syncing_purah_pad">Syncing Purah Pad…</string>
+    <string name="login_hint_title">Login Password Hint</string>
+    <string name="login_hint_message">Enter your official adventurer credentials:\n\n• Email: tallercmovil@gmail.com\n• Password: t4ll3rcm0v1l?</string>
+    <string name="login_hint_confirm">Got it</string>
+
+    <!-- Validaciones del formulario -->
+    <string name="error_empty_email">Email cannot be empty</string>
+    <string name="error_invalid_email_format">Please enter a valid email address</string>
+    <string name="error_empty_password">Password cannot be empty</string>
+    <string name="error_invalid_credentials">Invalid credentials. Check your email or password.</string>
+
+    <!-- Descripciones de accesibilidad -->
+    <string name="cd_zelda_logo">The Legend of Zelda: Tears of the Kingdom Logo</string>
+    <string name="cd_zonai_ring">Zonai synchronization ring</string>
+    <string name="cd_email_icon">Email address icon</string>
+    <string name="cd_password_icon">Password lock icon</string>
+    <string name="cd_show_password">Show password</string>
+    <string name="cd_hide_password">Hide password</string>
+    <string name="cd_arrow_forward">Enter Compendium</string>
+
+    <!-- Pantalla principal y categorias -->
+    <string name="categories_title">Field Guide</string>
+    <string name="hero_eyebrow_home">HYRULE FIELD CODEX</string>
+    <string name="hero_eyebrow_category">FIELD GUIDE</string>
+    <string name="hero_eyebrow_detail">COMPENDIUM RECORD</string>
+    <string name="hero_eyebrow_map">BREATH OF THE WILD ATLAS</string>
+    <string name="home_open_map_cta">Open Map</string>
+    <string name="footer_course_credit">Mobile Computing 2026 • UNAM</string>
+    <string name="cat_creatures_title">Creatures</string>
+    <string name="cat_creatures_subtitle">Fauna &amp; animals</string>
+    <string name="cat_creatures_count_default">83</string>
+    <string name="cat_equipment_title">Equipment</string>
+    <string name="cat_equipment_subtitle">Weapons &amp; shields</string>
+    <string name="cat_equipment_count_default">120</string>
+    <string name="cat_materials_title">Materials</string>
+    <string name="cat_materials_subtitle">Plants &amp; ingredients</string>
+    <string name="cat_materials_count_default">110</string>
+    <string name="cat_monsters_title">Monsters</string>
+    <string name="cat_monsters_subtitle">Enemies &amp; bosses</string>
+    <string name="cat_monsters_count_default">84</string>
+    <string name="cat_treasures_title">Treasures</string>
+    <string name="cat_treasures_subtitle">Chests, ores &amp; rare gems</string>
+    <string name="cat_treasures_count_default">58</string>
+
+    <!-- Seccion de recomendados -->
+    <string name="recommended_title">Recommended for you</string>
+    <string name="recommended_subtitle">Handpicked legends of Hyrule</string>
+    <string name="rec_tag_sacred_weapon">SACRED WEAPON</string>
+    <string name="rec_tag_royal_steed">ROYAL STEED</string>
+    <string name="rec_tag_royal_defense">ROYAL DEFENSE</string>
+    <string name="rec_master_sword_name">Master Sword</string>
+    <string name="rec_master_sword_stat">Power: 30–60</string>
+    <string name="rec_master_sword_desc">The blade that seals the darkness</string>
+    <string name="rec_white_horse_name">White Horse</string>
+    <string name="rec_white_horse_stat">Royal Mount • 220 HP</string>
+    <string name="rec_white_horse_desc">A rare pure-white steed descended from Hyrule\'s royal bloodline</string>
+    <string name="rec_hylian_shield_name">Hylian Shield</string>
+    <string name="rec_hylian_shield_stat">Defense: 90</string>
+    <string name="rec_hylian_shield_desc">Traditional shield of Hyrule\'s knights</string>
+    <string name="rec_stat_attack_format">Attack: %1$d</string>
+    <string name="rec_stat_defense_format">Defense: %1$d</string>
+    <string name="rec_stat_hearts_format">Hearts recovered: %1$s</string>
+    <string name="cd_toggle_sound_on">Sound effects enabled</string>
+    <string name="cd_toggle_sound_off">Sound effects muted</string>
+    <string name="cd_navigate_arrow">Open entry</string>
+    <string name="cd_category_icon_format">%1$s category icon</string>
+
+    <!-- Listado por categoria -->
+    <string name="banner_compendium_subtitle">Hyrule Compendium</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="category_empty_state">No compendium entries found in this section.</string>
+    <string name="category_no_search_results">No entries match your search.</string>
+    <string name="search_entries_placeholder">Filter %1$s by name…</string>
+    <string name="cd_search_icon">Search entries</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="hero_eyebrow_with_count_format">%1$s • %2$d entries</string>
+    <string name="cd_switch_to_grid_view">Switch to grid view</string>
+    <string name="cd_switch_to_list_view">Switch to list view</string>
+    <string name="list_stat_hearts_format">Hearts: %1$s</string>
+    <string name="grid_entry_id_format">#%1$03d</string>
+
+    <!-- Pantalla de detalle -->
+    <string name="detail_tag_base_game">BASE GAME</string>
+    <string name="detail_tag_dlc">DLC</string>
+    <string name="detail_entry_number_format">No. %1$d</string>
+    <string name="detail_description_title">Description</string>
+    <string name="detail_common_locations_title">Common Locations</string>
+    <string name="detail_unknown_location">Unknown location</string>
+    <string name="detail_bullet_item_format">•  %1$s</string>
+    <string name="detail_properties_title">Combat &amp; Item Properties</string>
+    <string name="detail_attack_format">Attack Power: %1$d</string>
+    <string name="detail_defense_format">Defense Rating: %1$d</string>
+    <string name="detail_cooking_effect_format">Cooking Effect: %1$s</string>
+    <string name="detail_hearts_recovered_format">Hearts Recovered: %1$s</string>
+    <string name="detail_drops_title">Recoverable Drops</string>
+    <string name="cd_description_icon">Description camera icon</string>
+    <string name="cd_entry_image_format">Image of %1$s</string>
+    <string name="cd_location_pin">Location</string>
+    <string name="cd_drop_item">Recoverable drop</string>
+
+    <!-- Buscador global, zonas e historial -->
+    <string name="home_greeting_format">Welcome back, %1$s</string>
+    <string name="home_greeting_default">Welcome back, Hero</string>
+    <string name="home_status_subtitle">Hyrule Field Codex • Sheikah Archive</string>
+    <string name="home_total_entries_format">%1$d entries</string>
+    <string name="home_global_search_placeholder">Find a beast, weapon, or region…</string>
+    <string name="home_search_results_header_format">%1$d matches found</string>
+    <string name="home_no_global_matches">No matching compendium entries found.</string>
+    <string name="explore_realm_title">Hyrule Territories</string>
+    <string name="explore_zones_badge">REGIONAL ARCHIVE • HYRULE</string>
+    <string name="zone_entries_count_format">%1$d entries in this zone</string>
+    <string name="cd_next_zone">Show next Hyrule zone</string>
+    <string name="cd_zones_banner">Hyrule zones banner</string>
+    <string name="recommended_open_cta">Open</string>
+    <string name="cd_hyrule_wallpaper">Hyrule landscape background</string>
+    <string name="cd_category_scenery_bg">Hyrule scenery background</string>
+    <string name="cd_recommended_bg">Breath of the Wild panoramic background</string>
+    <string name="cd_refresh_data">Refresh data</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="search_history_label">Recent searches</string>
+    <string name="action_clear_history">Clear history</string>
+    <string name="cd_remove_history_item">Remove search history item</string>
+    <string name="cd_history_icon">Recent search</string>
+    <string name="monster_hp_format">%1$,d HP</string>
+    <string name="detail_hp_format">Health Points: %1$,d HP</string>
+
+    <!-- Menu superior desplegable -->
+    <string name="cd_open_categories_menu">Open categories menu</string>
+    <string name="menu_categories_header">Hyrule Field Guide</string>
+    <string name="menu_categories_hint">Tap a category or expand its submenu</string>
+    <string name="cd_expand_submenu">Expand category submenu</string>
+    <string name="cd_collapse_submenu">Collapse category submenu</string>
+    <string name="menu_browse_all_format">Open %1$s</string>
+    <string name="menu_sub_creatures_1">Horses &amp; Wild Mounts</string>
+    <string name="menu_sub_creatures_2">Birds, Fish &amp; Critters</string>
+    <string name="menu_sub_equipment_1">Swords &amp; Melee Weapons</string>
+    <string name="menu_sub_equipment_2">Bows &amp; Shields</string>
+    <string name="menu_sub_materials_1">Wild Herbs &amp; Flora</string>
+    <string name="menu_sub_materials_2">Cooking Ingredients &amp; Elixirs</string>
+    <string name="menu_sub_monsters_1">Common Enemies &amp; Scouts</string>
+    <string name="menu_sub_monsters_2">Mini-Bosses &amp; Lynels</string>
+    <string name="menu_sub_treasures_1">Treasure Chests &amp; Ore Deposits</string>
+    <string name="menu_sub_treasures_2">Rare Gems &amp; Ruin Relics</string>
+
+    <!-- Filtros avanzados de criaturas y monstruos -->
+    <string name="advanced_filters_title">Advanced Filters</string>
+    <string name="advanced_filters_active_format">%1$d active</string>
+    <string name="action_reset_filters">Reset</string>
+    <string name="filter_zone_label">Zone (Common Locations)</string>
+    <string name="filter_zone_all">All Zones</string>
+    <string name="cd_select_zone">Select Hyrule zone</string>
+    <string name="filter_hp_label">Health Points (HP)</string>
+    <string name="filter_hp_all">All HP</string>
+    <string name="filter_hp_low">Low HP</string>
+    <string name="filter_hp_medium">Medium HP</string>
+    <string name="filter_hp_high">High HP / Boss</string>
+    <string name="filter_hp_range_monsters">Low: 1–99 HP • Medium: 100–599 HP • High / Boss: 600+ HP</string>
+    <string name="filter_hp_range_creatures">Low: 1–19 HP • Medium: 20–149 HP • High / Apex: 150+ HP</string>
+    <string name="cd_expand_filters">Expand advanced filters</string>
+    <string name="cd_collapse_filters">Collapse advanced filters</string>
+    <string name="cd_filter_icon">Advanced filters</string>
+    <string name="category_no_filter_results">No entries match your search or active filters.</string>
+
+    <!-- Navegacion por ubicacion -->
+    <string name="detail_locations_tap_hint">Tap a region to explore all entries in that zone</string>
+    <string name="cd_open_location_format">Explore entries in %1$s</string>
+    <string name="location_screen_badge">REGION ARCHIVE</string>
+    <string name="location_empty_state">No compendium entries were found for this exact region.</string>
+    <string name="action_view_all">View all</string>
+    <string name="location_filter_all_format">All (%1$d)</string>
+    <string name="location_filter_category_format">%1$s (%2$d)</string>
+
+    <!-- Mapa interactivo de BOTW -->
+    <string name="cat_map_title">Hyrule Map</string>
+    <string name="cat_map_subtitle">BOTW Regions &amp; Shrines</string>
+    <string name="cat_map_count_default">15</string>
+    <string name="menu_sub_map_1">15 Tower Regions &amp; Settlements</string>
+    <string name="menu_sub_map_2">120 Base Shrines &amp; DLC Trials</string>
+    <string name="map_screen_title">Hyrule Map (BOTW)</string>
+    <string name="map_summary_stats_format">%1$d Regions • %2$d Shrines • %3$d DLC</string>
+    <string name="map_tap_pin_hint">Tap a tower pin on the map or pick a region below</string>
+    <string name="cd_botw_map_image">Breath of the Wild Hyrule map</string>
+    <string name="cd_map_region_pin_format">Select %1$s region on map</string>
+    <string name="map_settlements_title">Settlements</string>
+    <string name="map_no_settlements">No major settlements recorded in this region.</string>
+    <string name="map_shrines_title_format">Ancient Shrines (%1$d)</string>
+    <string name="map_dlc_shrines_title_format">DLC Shrines (%1$d)</string>
+    <string name="map_shrine_puzzle_format">Trial: %1$s</string>
+    <string name="map_explore_entries_cta">Explore Compendium in %1$s</string>
+    <string name="map_region_shrine_count_format">%1$d shrines</string>
+    <string name="map_region_dlc_count_format">%1$d DLC</string>
+    <string name="map_empty_state">No Breath of the Wild regions available.</string>
+
+    <!-- Datos curiosos y pie de pagina -->
+    <string name="fun_facts_badge">HYRULE FUN FACTS</string>
+    <string name="fun_fact_index_format">%1$d / %2$d</string>
+    <string name="fun_facts_tap_next_hint">Tap for another fact</string>
+    <string name="cd_fun_fact_icon">Fun fact icon</string>
+    <string name="cd_next_fun_fact">Show next fun fact</string>
+    <string name="fun_fact_1_title">The Cucco Revenge Squad</string>
+    <string name="fun_fact_1_body">In Breath of the Wild, striking a Cucco repeatedly summons an unstoppable flock of Cuccos—an iconic Zelda tradition since A Link to the Past.</string>
+    <string name="fun_fact_2_title">Master Sword Awakening</string>
+    <string name="fun_fact_2_body">Its base attack power is 30, but near Calamity Ganon\'s Malice, Guardians, or inside Divine Beasts it glows blue and rises to 60.</string>
+    <string name="fun_fact_3_title">Tribute on Satori Mountain</string>
+    <string name="fun_fact_3_body">The Lord of the Mountain (Satori) glowing under the cherry blossom tree was created as a heartfelt tribute to late Nintendo president Satoru Iwata.</string>
+    <string name="fun_fact_4_title">Shield Surfing Friction Physics</string>
+    <string name="fun_fact_4_body">Ancient Shields and Radiant Shields have the lowest friction in the game, letting Link surf faster over grass, sand, and stone with less durability loss.</string>
+    <string name="fun_fact_5_title">Metal Gear Attracts Lightning</string>
+    <string name="fun_fact_5_body">Drop a metallic weapon next to enemies during a thunderstorm and the lightning bolt will strike them instead of Link.</string>
+    <string name="fun_fact_6_title">900 Hidden Korok Seeds</string>
+    <string name="fun_fact_6_body">There are 900 Koroks hidden across Hyrule—collecting them all rewards Hestu\'s Gift, though only 441 are needed to max every inventory slot.</string>
+    <string name="fun_fact_7_title">The Royal White Horse</string>
+    <string name="fun_fact_7_body">Found near Safula Hill, the White Horse is a direct descendant of Princess Zelda\'s royal steed from 100 years before Breath of the Wild.</string>
+    <string name="fun_fact_8_title">Blood Moon Critical Cooking</string>
+    <string name="fun_fact_8_body">Cooking between 11:30 PM and midnight right before a Blood Moon guarantees a critical dish bonus with extra hearts or longer effects.</string>
+    <string name="footer_student_credit">Alumno: Juan Carlos Torres Chávez</string>
+
+    <!-- Estados de carga y errores de red -->
+    <string name="loading_compendium_data">Syncing with Purah Pad…</string>
+    <string name="error_title">Purah Pad Connection Interrupted</string>
+    <string name="error_no_internet">No internet connection detected. Please check your Wi-Fi or mobile data and try again.</string>
+    <string name="error_timeout">Connection timed out while contacting the Hyrule Compendium server.</string>
+    <string name="error_http_format">Server communication error (HTTP %1$d). Please try again.</string>
+    <string name="error_generic">An unexpected network error occurred while loading compendium data.</string>
+    <string name="action_retry">Retry</string>
+</resources>
+
