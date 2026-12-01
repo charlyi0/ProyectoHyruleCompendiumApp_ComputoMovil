@@ -1,6 +1,6 @@
 # Proyecto CM2026 — Hyrule Compendium App
 
-Aplicación Android nativa inspirada en *The Legend of Zelda: Breath of the Wild* y *Tears of the Kingdom*, desarrollada como proyecto final para la materia de **Cómputo Móvil (UNAM, 2026)**. Profesor nunca he jugado un juego de estos espero poder cumplir con la tematica me la pase investigando del juego y en base a los videos grabados e indagando mas en youtube con las ligas que nos paso profesor.
+Aplicación Android nativa inspirada en *The Legend of Zelda: Breath of the Wild* y *Tears of the Kingdom*, desarrollada como proyecto final para la materia de **Cómputo Móvil (UNAM, 2026)**. Profesor nunca he jugado un juego de estos espero poder cumplir con la tematica me la pase investigando del juego y en base a los videos grabados e indagando mas en youtube con las ligas que nos paso profesor. El menu que cambia la vista se trabajo en base a la pagina de coppel 
 
 - **Alumno:** Juan Carlos Torres Chávez
 - **Nombre de la app:** `Proyecto CM2026`
